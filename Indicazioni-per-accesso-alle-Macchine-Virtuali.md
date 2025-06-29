@@ -184,6 +184,6 @@ Applicate il `FastQC` sui seguenti file che trovate a questo percorso `/data/pra
   
     *Suggerimento*: il comando base per eseguire **fastqc** è `fastqc --noextract PERCORSO/NOMEFILE -o $(pwd)`
 
-[Indice](#accesso-alle-VM)
+[Indice](#accesso-alle-macchine-virtuali)
 
 [Programma](https://github.com/bfosso/PMCUTSM/wiki) 
