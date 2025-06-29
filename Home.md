@@ -3,13 +3,56 @@
 ## Programma del corso 
 
 ### **Day 1 - Welcome and general Introduction**
-Time | Learning Experience | Topic
--- | -- | -- 
-10:00-12:00 | Welcome and registration
-12:00-14:00 | Welcome cocktail
-14:00-14:30 | Welcome and short intro on ELIXIRIntroduction to the course
-14:30-17:30 | Lecture | - What is metagenomics - metabarcoding vs shotgunIntro on sequencing technologies - Second Generation Technologies - Third Generation TechnologiesIntroduction to DNA-metabarcoding - Historical notes- Applications: from the gut microbiome to food traceabilityExperimental design
-17:30-18:00 | Hands-On | Access to virtual machines and upload/download tests of files and folders
+<table>
+  <tbody>
+    <tr>
+      <th align="left">Time</th>
+      <th align="left">Learning Experience</th>
+      <th align="left">Topic</th>
+    </tr>
+    <tr>
+      <td align="left"> 10:00 - 12:00 </td>
+      <td align="left"></td>
+      <td align="left">Welcome and registration</td>
+    </tr>
+    <tr>
+      <td align="left"> 12:00 - 14:00 </td>
+      <td align="left"></td>
+      <td align="left">Welcome cocktail</td>
+    </tr>
+    <tr>
+      <td align="left"> 14:00 - 14:30 </td>
+      <td align="left"> Lecture </td>
+      <td>
+        <ul>
+          <li>Welcome and short intro on ELIXIR</li>
+          <li>Introduction to the course</li>
+        </ul>
+      </td>
+    </tr>
+    <tr>
+      <td align="left"> 14:30 - 17:30 </td>
+      <td align="left"> Lecture </td>
+      <td>
+        <ul>
+          <li>What is metagenomics - metabarcoding vs shotgun</li>
+          <li>Intro on sequencing technologies - Second Generation Technologies - Third Generation Technologies</li>
+          <li>Introduction to DNA-metabarcoding - Historical notes- Applications: from the gut microbiome to food traceability</li>
+        </ul>
+      </td>
+    </tr>
+     <tr>
+      <td align="left"> 17:30 - 18:00 </td>
+      <td align="left">Hands-On</td>
+      <td align="left">Access to virtual machines and upload/download tests of files and folders</td>
+    </tr>
+  </tbody>
+</table>
+
+
+
+
+
 
 ### **Day 2 - Analysis of microbiome biodiversity through DNA metabarcoding**
 
@@ -18,12 +61,100 @@ Time | Learning Experience | Topic
 09:00-09:45 | Lecture | Amplicon sequencing: Variable regions vs full length
 09:45-10:30 | Hands-On | Characteristics of the raw sequencing data - Data visualization - Data quality: fastqc/multiqc- Data import into qiime- Data pre-processing
 10:30-11:00 | Coffee Break
-11:00-12:00 | Lecture | Denoising vs OTU-clustering & Chimera removalTaxonomic classification: Approaches based on similarity analysis vs Bayesian classifiers
+11:00-12:00 | Lecture | 
 12:00-13:00 | Hands-On | - Data denoising- Taxonomic classification of data and visualization of relative abundances
 13:00-14:00 | Lunch Break
 14:00-14:30 | Questions and answers
-14:30-15:30 | Lecture | Theoretical notes on the concept of Diversity and Diversity measuresData normalization for Rarefaction and CLR- Dimensional reduction approaches (PCoA/PCA) and permANOVA testsStatistical tests on alpha diversity and beta diversity metricsDifferential Abundance Analysis
-15:30-17:00 | Hands-On | - Rarefaction and diversity metrics- Statistical Comparison- Differential Abundance Analysis
+14:30-15:30 | Lecture | - 
+15:30-17:00 | Hands-On | - - - 
+
+<table>
+  <tbody>
+    <tr>
+      <th align="left">Time</th>
+      <th align="left">Learning Experience</th>
+      <th align="left">Topic</th>
+    </tr>
+    <tr>
+      <td align="left"> 09:00 - 09:45 </td>
+      <td align="left"> Lecture </td>
+      <td align="left">Amplicon sequencing: Variable regions vs full length</td>
+    </tr>
+    <tr>
+      <td align="left"> 09:45 - 10:30 </td>
+      <td align="left">Hands-On</td>
+      <td align="left">
+      <ul>
+          <li>Characteristics of the raw sequencing data</li>
+          <li>Data visualization</li>
+          <li>Data quality: fastqc/multiqc</li>
+          <li>Data import into qiime</li>
+          <li>Data pre-processing</li>
+        </ul>  
+      </td>
+    </tr>
+    <tr>
+      <td align="left"> 10:30 - 11:00 </td>
+      <td align="left"></td>
+      <td> Coffee Break </td>
+    </tr>
+    <tr>
+      <td align="left"> 11:00 - 12:00 </td>
+      <td align="left"> Lecture </td>
+      <td>
+        <ul>
+          <li>Denoising vs OTU-clustering & Chimera removal</li>
+          <li>Taxonomic classification: Approaches based on similarity analysis vs Bayesian classifiers</li>
+        </ul>
+      </td>
+    </tr>
+     <tr>
+      <td align="left"> 12:00 - 13:00 </td>
+      <td align="left"> Hands-On </td>
+      <td align="left">
+      <ul>
+          <li>Data Denoising</li>
+          <li>Taxonomic classification of data and visualization of relative abundances</li>
+        </ul>
+        </td>
+    </tr>
+    <tr>
+      <td align="left"> 13:00 - 14:00 </td>
+      <td align="left"></td>
+      <td> Lunch Break </td>
+    </tr>
+    <tr>
+      <td align="left"> 14:00 - 14:30 </td>
+      <td align="left"></td>
+      <td> Questions and answers </td>
+    </tr>
+    <tr>
+      <td align="left"> 14:30 - 15:30 </td>
+      <td align="left"> Lecture </td>
+      <td align="left">
+      <ul>
+          <li>Theoretical notes on the concept of Diversity and Diversity measures</li>
+          <li>Data normalization for Rarefaction and CLR</li>
+          <li>Dimensional reduction approaches (PCoA/PCA) and permANOVA tests</li>
+          <li>Dimensional reduction approaches (PCoA/PCA) and permANOVA tests</li>
+          <li>Statistical tests on alpha diversity and beta diversity metrics</li>
+          <li>Differential Abundance Analysis</li>
+        </ul>
+        </td>
+    </tr>
+    <tr>
+      <td align="left"> 15:30 - 17:00 </td>
+      <td align="left"> Hands-On </td>
+      <td align="left">
+      <ul>
+          <li>Rarefaction and diversity metrics</li>
+          <li>Statistical Comparison</li>
+          <li>Differential Abundance Analysis</li>
+        </ul>
+        </td>
+    </tr>
+  </tbody>
+</table>
 
 ### **Day 3 - Artificial Intelligence and the Microbiome**
 Time | Learning Experience | Topic
