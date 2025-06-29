@@ -211,8 +211,8 @@
     <tr>
       <td align="left"> 15:15 - 16:15 </td>
       <td align="left"> Lecture </td>
-      <td align="left"> The human microbiome and the Holobiont theory of evolution
-Duccio Cavalieri, University of Florence</td>
+      <td align="left"> <em><strong>The human microbiome and the Holobiont theory of evolution
+Duccio Cavalieri</em></strong>, University of Florence</td>
     </tr>
     <tr>
       <td align="left"> 16:15 - 17:30 </td>
