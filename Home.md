@@ -50,12 +50,7 @@
 </table>
 
 
-
-
-
-
 ### **Day 2 - Analysis of microbiome biodiversity through DNA metabarcoding**
-
 <table>
   <tbody>
     <tr>
@@ -143,17 +138,8 @@
   </tbody>
 </table>
 
-### **Day 3 - Artificial Intelligence and the Microbiome**
-Time | Learning Experience | Topic
--- | -- | -- 
-09:00-10:30 | Lecture |   - - - - 
-10:30-11:00 | Coffee Break
-11:00-12:30 | Exercise | - - - - 
-12:30-13:30 | Lunch Break
-13:30-15:00 | Lecture | - - - - -  - - - 
-15:00-15:30 | Coffee Break
-15:30-17:00 | Exercise | - - Interpretation of results with SHAP- Discussion of the results and comparison with traditional methods
 
+### **Day 3 - Artificial Intelligence and the Microbiome**
 <table>
   <tbody>
     <tr>
@@ -245,23 +231,97 @@ Duccio Cavalieri, University of Florence</td>
 
 
 **Day 4 - Analysis of the taxonomic and functional composition of the microbiome through shotgun metagenomics**
-Time | Learning Experience | Topic
--- | -- | -- 
-09:00-10:30 | Lecture | Sequencing technologiesBrief introduction to the main analysis techniques:- Taxonomic profiling- Functional profiling- Metagenome assembly and binningComputational tools for metagenomics- operating systems- hardware requests- software tools (nextflow-docker, etc)
-10:30-11:00 | Coffee Break
-11:00-12:30 | Lecture | Taxonomic and functional profiling using shotgun dataRaw data preprocessing: read filtering and host eliminationTaxonomic profiling:- MetaPhlAn- Kraken2/BrackenFunctional profiling: HUMANNTaxonomic profiling beyond the species level: Strain level analysis- The species concept in bacteria- Genomic variability within the species: strain, genome, pangenome - Strain level profiling: StrainPhlAn
-12:30-13:30 | Lunch Break
-13:30-15:00 | Hands-On | - MetaPhlAn- Kraken2/Bracken- HUMANN
-15:00-15:30 | Coffee Break
-15:30-16:00 | Hands-On | StrainPhlAn
-16:00-17:00 | Lecture | Metagenome assembly and binning- Binning- Quality measures for MAGs- Dereplication of MAGS- Taxonomic classification of MAGs- Hands On kMetaShot- Functional annotation of MAGs
-20:30 | Social Dinner ?
+<table>
+  <tbody>
+    <tr>
+      <th align="left">Time</th>
+      <th align="left">Learning Experience</th>
+      <th align="left">Topic</th>
+    </tr>
+    <tr>
+      <td align="left"> 09:00 - 10:30 </td>
+      <td align="left"> Lecture </td>
+      <td>
+      <ul>
+        <li>Brief introduction to the main analysis techniques:
+        <ul>  
+        <li>Taxonomic profiling</li>
+        <li>Functional profiling</li>
+        <li>Metagenome assembly and binning</li> 
+        </ul>  
+        </li>
+        <li>Computational tools for metagenomics</li>
+        <li>operating systems</li>
+        <li>hardware requests</li>
+        <li>software tools (nextflow-docker, etc)</li>
+      </ul>
+      </td>
+    </tr>
+    <tr>
+      <td align="left"> 10:30 - 11:00 </td>
+      <td align="left"></td>
+      <td> Coffee Break </td>
+    </tr>
+    <tr>
+      <td align="left"> 11:00 - 12:30 </td>
+      <td align="left"> Lecture </td>
+      <td>
+        <ul>
+          <li> Taxonomic and functional profiling using shotgun dataRaw data preprocessing: read filtering and host elimination</li>
+          <li>Taxonomic profiling:- MetaPhlAn- Kraken2/Bracken</li>
+          <li>Functional profiling: HUMANN</li>
+          <li>Taxonomic profiling beyond the species level: Strain level analysis</li>
+          <li>The species concept in bacteria</li>
+          <li>Genomic variability within the species: strain, genome, pangenome</li>
+          <li>Strain level profiling: StrainPhlAn</li>
+        </ul>
+      </td>
+    <tr>
+      <td align="left"> 12:30 - 13:30 </td>
+      <td align="left"></td>
+      <td> Lunch Break </td>
+    </tr>
+    <tr>
+      <td align="left"> 13:30 - 15:30 </td>
+      <td align="left"> Hands-On </td>
+      <td align="left">MetaPhlAn- Kraken2/Bracken- HUMANN</td>
+    </tr>
+    <tr>
+      <td align="left"> 15:00 - 15:30 </td>
+      <td align="left"></td>
+      <td> Coffee Break </td>
+    </tr>
+    <tr>
+      <td align="left"> 15:30 - 16:00 </td>
+      <td align="left"> Hands-On </td>
+      <td align="left">StrainPhlAn</td>
+    </tr>
+    <tr>
+      <td align="left"> 16:00 - 17:00 </td>
+      <td align="left"> Lecture with some Hands-On </td>
+      <td align="left">
+      <ul>
+          <li>Metagenome assembly and binning</li>
+          <li>Binning- Quality measures for MAGs</li>
+          <li>Dereplication of MAGS- Taxonomic classification of MAGs</li>
+          <li>Hands On kMetaShot</li>
+          <li>Functional annotation of MAGs</li>
+        </ul>
+        </td>
+    </tr>
+    <tr>
+      <td align="left"> 20:30 </td>
+      <td align="left"></td>
+      <td> Social Dinner? </td>
+    </tr>
+  </tbody>
+</table>
 
 ### **Day 5 - Case Studies**
 Time | Learning Experience | Topic
 -- | -- | -- 
-09:00-10:00 | Lecture | The human microbiome and the Holobiont theory of evolutionDuccio Cavalieri, University of Florence
-10:00-11:00 | Lecture | The Food MicrobiomeEugenio Parente, University of Basilicata
+09:00-10:00 | Question Time | 
+10:00-11:00 | Lecture | _**The Food Microbiome**_ Eugenio Parente, University of Basilicata
 11:00-11:15 | Coffee Break
-11:15-12:15 | Lecture | Living with microbes: The microbiome of the built environment and its implications in human wellbeingAntonia Bruno, University of Milan Bicocca
-12:15-13:15 | Lecture | Strain-resolved metagenomics of the human and food microbiomesEdoardo Pasolli, University of Naples
+11:15-12:15 | Lecture | _**Living with microbes: The microbiome of the built environment and its implications in human wellbeing**_ Antonia Bruno, University of Milan Bicocca
+12:15-13:15 | Lecture | _**Strain-resolved metagenomics of the human and food microbiomes**_ Edoardo Pasolli, University of Naples
