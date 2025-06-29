@@ -230,7 +230,7 @@ Duccio Cavalieri, University of Florence</td>
 </table>
 
 
-**Day 4 - Analysis of the taxonomic and functional composition of the microbiome through shotgun metagenomics**
+### **Day 4 - Analysis of the taxonomic and functional composition of the microbiome through shotgun metagenomics**
 <table>
   <tbody>
     <tr>
