@@ -186,4 +186,4 @@ Applicate il `FastQC` sui seguenti file che trovate a questo percorso `/data/pra
 
 [Indice](#accesso-al-server)
 
-[Programma Esercitazioni](../README.md) 
+[Programma](https://github.com/bfosso/PMCUTSM/wiki) 
