@@ -211,8 +211,7 @@
     <tr>
       <td align="left"> 15:15 - 16:15 </td>
       <td align="left"> Lecture </td>
-      <td align="left"> <em><strong>The human microbiome and the Holobiont theory of evolution
-Duccio Cavalieri</em></strong>, University of Florence</td>
+      <td align="left"> <em><strong>The human microbiome and the Holobiont theory of evolution</em></strong> - Duccio Cavalieri - University of Florence</td>
     </tr>
     <tr>
       <td align="left"> 16:15 - 17:30 </td>
@@ -321,7 +320,7 @@ Duccio Cavalieri</em></strong>, University of Florence</td>
 Time | Learning Experience | Topic
 -- | -- | -- 
 09:00-10:00 | Question Time | 
-10:00-11:00 | Lecture | _**The Food Microbiome**_ Eugenio Parente, University of Basilicata
+10:00-11:00 | Lecture | _**The Food Microbiome**_ - Eugenio Parente, University of Basilicata
 11:00-11:15 | Coffee Break
-11:15-12:15 | Lecture | _**Living with microbes: The microbiome of the built environment and its implications in human wellbeing**_ Antonia Bruno, University of Milan Bicocca
-12:15-13:15 | Lecture | _**Strain-resolved metagenomics of the human and food microbiomes**_ Edoardo Pasolli, University of Naples
+11:15-12:15 | Lecture | _**Living with microbes: The microbiome of the built environment and its implications in human wellbeing**_ - Antonia Bruno, University of Milan Bicocca
+12:15-13:15 | Lecture | _**Strain-resolved metagenomics of the human and food microbiomes**_ - Edoardo Pasolli, University of Naples
