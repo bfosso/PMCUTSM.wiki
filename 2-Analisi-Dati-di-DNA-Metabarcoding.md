@@ -214,8 +214,7 @@ In particolare:
     X e Y rappresentano i campioni in analisi e in particolare le specie osservate. Quindi la misura tiene conto solo del fatto che una specie sia osservata o meno e non della sua abbondanza.   
   - Distanza di **Bray-Curtis**: una misura quantitativa della dissimilarità;  
               [[https://github.com/bfosso/PMCUTSM/blob/main/bray_curtis.gif|bray_curtis.gif]]
-
-              Dove:  
+Dove:  
                   - *i* e *j* sono i due campioni in analisi;  
                   - S<sub>i</sub> e S<sub>j</sub> rappresentano la somma delle conte delle specie osservate nei siti *i* e *j*;  
                   - C<sub>ij</sub>: E' la somma delle conte più basse delle specie comuni a entrambi i siti.  
