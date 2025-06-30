@@ -186,7 +186,7 @@ Possiamo procedere con le analisi.
     ```
     ```
     qiime taxa barplot \
-        --i-table table_16S.qza \
+        --i-table /data/practices_data/microbiome/table_16S.qza \
         --i-taxonomy /data/practices_data/microbiome/taxonomy_16S_SKLEARN.qza \
         --m-metadata-file metadata.csv \
         --o-visualization taxa-bar-plots_16S_SKLEARN.qzv
