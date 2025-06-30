@@ -362,4 +362,4 @@ Abbiamo effettuato la comparazione a livello di ASV ma potremmo essere interessa
 ## Letture consigliate    
 - Michael C. Whitlock, Dolph Schluter ANALISI STATISTICA DEI DATI BIOLOGICI - Capitolo 13  
 
-[Programma Esercitazioni](../README.md) 
+[Programma](https://github.com/bfosso/PMCUTSM/wiki) 
