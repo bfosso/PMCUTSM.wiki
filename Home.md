@@ -297,13 +297,14 @@
     </tr>
     <tr>
       <td align="left"> 16:00 - 17:00 </td>
-      <td align="left"> Lecture with some Hands-On </td>
+      <td align="left"> Lecture </td>
       <td align="left">
       <ul>
           <li>Metagenome assembly and binning</li>
           <li>Binning- Quality measures for MAGs</li>
           <li>Dereplication of MAGS- Taxonomic classification of MAGs</li>
-          <li>Hands On kMetaShot</li>
+          <li>Taxonomic classification of MAGs</li>
+          <li>MAGs Taxonomic Classification with kMetaShot</li>
           <li>Functional annotation of MAGs</li>
         </ul>
         </td>
