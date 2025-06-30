@@ -8,11 +8,11 @@ Accesso alle Macchine Virtuali
 
 
 # Accesso alle VM
-Il resto delle **Esercitazioni** richiederà l' utilizzo di server messi a disposizione dal Datacenter **ReCaS**.  
+Il resto delle **Esercitazioni** richiederà l' utilizzo delle macchine virtuali messe a disposizione dalla piattaforma **COMPUTE** di **ELIXIR-IT**.  
 A ognuno di voi è stato assegnato un utente che utilizzerete per collegarvi sulle macchine che andremo a utilizzare.  
 
-Per accedervi dovrete accedere alla tabella disponibile a questo [link](https://docs.google.com/spreadsheets/d/15Cel1MqSqiwrpdFie2IamiKgRsxYNrATFKXJ75qUrWU/edit?usp=sharing).  
-Dovrete scaricare il file chiave corrispondente al vostro user da questa [cartella](https://drive.google.com/drive/folders/1NicEiUmXrA-8shoB4aG1g3JpXuHkYHXd?usp=sharing).  
+Per accedervi dovrete accedere alla tabella disponibile a questo [link](https://docs.google.com/spreadsheets/d/17zbJIjaj1G7Gs2hAEzQq5cHbOj7RtzKpXKKlmNwrDSY/edit?usp=sharing).  
+Dovrete scaricare il file chiave corrispondente al vostro user da questa [cartella](https://drive.google.com/drive/folders/1POvnspJ7mjtYPspjPAtsLRxmYUPDWJLl?usp=sharing).  
 
 Una volta completato il download del file non lo dovete aprire. Al massimo spostatelo nella cartella che trovate più comoda.  
 ***Soprattutto per chi di voi utilizza sistemi UNIX-based consiglio di non spostare il file, così lo troverà direttamente
@@ -22,16 +22,16 @@ in download quando dovrà utilizzare il terminale.***
 Gli utilizzatori di sistemi operativi UNIX-based dovranno utilizzare direttamente il **terminale** (cercate l' applicazione terminale tra quelle disponibili) e digitare i seguenti comandi:  
 Il comando generale è:  
 ```
-chmod 600 /path/to/the/key/userX
+chmod 600 /path/to/the/key/userNAME
 
-ssh -i /path/to/the/key/userX userX@212.189.202.41 
+ssh -i /path/to/the/key/userNAME userX@212.189.202.41 
 ```
 
-Se avete scaricato il file in Downloads:  
+Ad esempio se avete scaricato il file in Downloads:  
 ```
-chmod 600 ~/Desktop/user5
+chmod 600 ~/Desktop/userNAME
 
-ssh -i ~/Downloads/user5 user5@212.189.202.41 
+ssh -i ~/Downloads/userNAME user5@212.189.202.41 
 ```
 Alla prima connessione il sistema vi chiederà se il server sia "fidato" e dovrete digitare `yes`.  
 Di seguito vi chiederà la **password** (vi verrà comunicata al momento) e dovrete inserirla.  
@@ -164,25 +164,6 @@ Conoscendo il quality score associato a ciascuna base delle sequenze ottenute du
 Di fatto, l'**EE** è dato dalla sommatoria delle *Probabilità di errore P* osservate. In modo estremamente empirico, data una sequenza stima il numero di basi 
 che ci aspettiamo siano state chiamate in modo erroneo nella sequenza nella sequenza.  
 
-## Come valutare la qualità dei dati
-Una volta ottenuti dei dati di sequenziamento la prima cosa che va fatta è una valutazione della loro qualità.  
-A questo scopo utilizzeremo un tool ampiamente utilizzato [`FastQC`](https://www.bioinformatics.babraham.ac.uk/projects/fastqc/).  
-Eseguiamo le seguenti operazioni:  
-1. Colleghiamoci al server;   
-2. Attiviamo l' ambiente virtuale che andremo a utilizzare:  
-   `source /opt/miniconda3/bin/activate assembly`
-3. Creiamo una cartella dove scaricheremo i dati per questo tutorial ed eseguiremo le analisi:  
-    `mkdir fastqc_test && cd fastqc_test`
-4. Eseguiamo il FastQC:  
-    `fastqc --noextract  /data/practices_data/s_6_1.fastq.gz -o $(pwd)`  
-5. Scarichiamo sui nostri computer i seguenti file il file `s_6_1.fastq.html` sul nostro computer.  
-
-Per avere una descrizione dei boxplot potete utilizzare la relativa pagina [Wikipedia](https://en.wikipedia.org/wiki/Box_plot).  
-
-### Esercizio 1
-Applicate il `FastQC` sui seguenti file che trovate a questo percorso `/data/practices_data/microbiome/input_data/BAM_1012_136_R1.fastq.gz`.  
-  
-    *Suggerimento*: il comando base per eseguire **fastqc** è `fastqc --noextract PERCORSO/NOMEFILE -o $(pwd)`
 
 [Indice](#accesso-alle-macchine-virtuali)
 
