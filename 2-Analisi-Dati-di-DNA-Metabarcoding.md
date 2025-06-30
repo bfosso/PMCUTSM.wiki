@@ -147,24 +147,23 @@ Possiamo procedere con le analisi.
           --o-representative-sequences rep-seqs_16S.qza \
           --o-denoising-stats denoising-stats_16S.qza &   
  
-     Essendo una operazione molto lunga abbiamo già effettuato il denoising. Dovete solo copiare i file:  
-    `cp -r /data/practices_data/microbiome/{rep-seqs_16S.qza,denoising-stats_16S.qza,table_16S.qza} .`   
+     Essendo una operazione molto lunga abbiamo già effettuato il denoising. Quindi punteremo sui file qza di input precomputati.   
 
 * Andiamo a creare dei file di visualizzazione per verificare come sia andata la procedura di **Denoising**:  
     ```
     qiime feature-table summarize \
-       --i-table table_16S.qza \
+       --i-table /data/practices_data/microbiome/table_16S.qza \
        --o-visualization table_16S.qzv \
        --m-sample-metadata-file metadata.csv 
     ```
     ```
     qiime feature-table tabulate-seqs \
-        --i-data rep-seqs_16S.qza \
+        --i-data /data/practices_data/microbiome/rep-seqs_16S.qza \
         --o-visualization rep-seqs.qzv
     ```
     ```
     qiime metadata tabulate \
-        --m-input-file denoising-stats_16S.qza \
+        --m-input-file /data/practices_data/microbiome/denoising-stats_16S.qza \
         --o-visualization denoising-stats_16S.qzv
     ```
   
