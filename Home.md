@@ -282,7 +282,7 @@
     </tr>
     <tr>
       <td align="left"> 13:30 - 15:30 </td>
-      <td align="left"> Hands-On </td>
+      <td align="left"> <a href="https://github.com/bfosso/PMCUTSM/wiki/4-%E2%80%90-Analysis-of-the-taxonomic-and-functional-composition-of-the-microbiome-through-shotgun-metagenomics">Hands-On</a> </td>
       <td align="left">MetaPhlAn- Kraken2/Bracken- HUMANN</td>
     </tr>
     <tr>
@@ -292,7 +292,7 @@
     </tr>
     <tr>
       <td align="left"> 15:30 - 16:00 </td>
-      <td align="left"> Hands-On </td>
+      <td align="left"> <a href="https://github.com/bfosso/PMCUTSM/wiki/4-%E2%80%90-Analysis-of-the-taxonomic-and-functional-composition-of-the-microbiome-through-shotgun-metagenomics">Hands-On</a> </td>
       <td align="left">StrainPhlAn</td>
     </tr>
     <tr>
