@@ -93,7 +93,7 @@
     </tr>
      <tr>
       <td align="left"> 12:00 - 13:00 </td>
-      <td align="left"> <a href"https://github.com/bfosso/PMCUTSM/wiki/2-Analisi-Dati-di-DNA-Metabarcoding#denoising">Hands-On</a> </td>
+      <td align="left"> <a href"https://github.com/bfosso/PMCUTSM/wiki/2-Analisi-Dati-di-DNA-Metabarcoding">Hands-On</a> </td>
       <td align="left">
       <ul>
           <li>Data Denoising</li>
@@ -126,7 +126,7 @@
     </tr>
     <tr>
       <td align="left"> 15:30 - 17:00 </td>
-      <td align="left"> Hands-On </td>
+      <td align="left"> <a href"https://github.com/bfosso/PMCUTSM/wiki/2-Analisi-Dati-di-DNA-Metabarcoding">Hands-On</a> </td>
       <td align="left">
       <ul>
           <li>Rarefaction and diversity metrics</li>
