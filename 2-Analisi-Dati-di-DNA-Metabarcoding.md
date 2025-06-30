@@ -211,9 +211,10 @@ In particolare:
   - Distanza di **Jaccard**: una misura qualitativa della dissimilarità;  
               [[https://github.com/bfosso/PMCUTSM/blob/main/Jaccard-Dissimilarity.gif|Jaccard-Dissimilarity.gif]]  
               [[https://github.com/bfosso/PMCUTSM/blob/main/Jaccard-Dissimilarity.gif|Jaccard_similarity.gif]] 
-              X e Y rappresentano i campioni in analisi e in particolare le specie osservate. Quindi la misura tiene conto solo del fatto che una specie sia osservata o meno e non della sua abbondanza.   
+    X e Y rappresentano i campioni in analisi e in particolare le specie osservate. Quindi la misura tiene conto solo del fatto che una specie sia osservata o meno e non della sua abbondanza.   
   - Distanza di **Bray-Curtis**: una misura quantitativa della dissimilarità;  
               [[https://github.com/bfosso/PMCUTSM/blob/main/bray_curtis.gif|bray_curtis.gif]]
+
               Dove:  
                   - *i* e *j* sono i due campioni in analisi;  
                   - S<sub>i</sub> e S<sub>j</sub> rappresentano la somma delle conte delle specie osservate nei siti *i* e *j*;  
