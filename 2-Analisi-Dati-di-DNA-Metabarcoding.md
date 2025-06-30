@@ -176,19 +176,18 @@ Possiamo procedere con le analisi.
       --i-reads /data/practices_data/microbiome/rep-seqs_16S.qza \
       --o-classification taxonomy_16S_SKLEARN.qza &
     
-    Essendo una operazione molto lunga abbiamo già effettuato la classificazione tassonomica. Dovete solo copiare i file:  
-    `cp -r /data/practices_data/microbiome/taxonomy_16S_SKLEARN.qza .`
+    Essendo una operazione molto lunga abbiamo già effettuato la classificazione tassonomica. Per i prossimi comandi punteremo sul file qza precomputato.
     
 * Adesso andiamo a generare dei file *qzv* che ci permettano di valutare i risultati della classificazione tassonomica:  
     ```
     qiime metadata tabulate \
-        --m-input-file taxonomy_16S_SKLEARN.qza \
+        --m-input-file /data/practices_data/microbiome/taxonomy_16S_SKLEARN.qza \
         --o-visualization taxonomy_16S_SKLEARN.qzv
     ```
     ```
     qiime taxa barplot \
         --i-table table_16S.qza \
-        --i-taxonomy taxonomy_16S_SKLEARN.qza \
+        --i-taxonomy /data/practices_data/microbiome/taxonomy_16S_SKLEARN.qza \
         --m-metadata-file metadata.csv \
         --o-visualization taxa-bar-plots_16S_SKLEARN.qzv
     ```
@@ -226,7 +225,7 @@ In particolare:
 * Prima di procedere con le misure di diversità dobbiamo costruire un albero filogenetico a partire dalle ASV ottenute.  
     ```
     qiime phylogeny align-to-tree-mafft-fasttree \
-      --i-sequences rep-seqs_16S.qza \
+      --i-sequences /data/practices_data/microbiome/rep-seqs_16S.qza \
       --o-alignment aligned-rep-seqs_16S.qza \
       --o-masked-alignment masked-aligned-rep-seqs_16S.qza \
       --o-tree unrooted-tree_16S.qza \
@@ -238,7 +237,7 @@ In particolare:
   Tutti i campioni con conte al di sotto del sampling depth saranno scartati.  
   ```
   qiime diversity alpha-rarefaction \
-      --i-table table_16S.qza \
+      --i-table /data/practices_data/microbiome/table_16S.qza \
       --i-phylogeny rooted-tree_16S.qza \
       --p-max-depth 70000 \
       --p-min-depth 1000\
@@ -305,7 +304,7 @@ Utilizzeremo [**ANCOM-BC (analysis of composition of microbiomes with bias-corre
 1. effettuiamo l'analisi comparativa:  
     ```
     qiime composition ancombc \
-    --i-table table_16S.qza \
+    --i-table /data/practices_data/microbiome/table_16S.qza \
     --m-metadata-file metadata.csv \
     --p-formula 'Gender + Condition' \
     --p-reference-levels Condition::Control \
@@ -328,7 +327,7 @@ Abbiamo effettuato la comparazione a livello di ASV ma potremmo essere interessa
 4. Dobbiamo raggruppare i dati al livello tassonomico d' interesse. In questo caso il 6 livello della tassonomia **GreenGenes2** (genere).
     ```
     qiime taxa collapse 
-      --i-table table_16S.qza 
+      --i-table /data/practices_data/microbiome/table_16S.qza 
       --i-taxonomy taxonomy_16S_SKLEARN.qza 
       --p-level 6 
       --o-collapsed-table table-l6.qza
