@@ -1,4 +1,4 @@
-1. Accesso alle Macchine Virtuali
+1 Accesso alle Macchine Virtuali
 ===================  
 - [Accesso alle VM](#accesso-alle-VM)
 - [Configurazione FileZilla](#configurazione-filezilla)
