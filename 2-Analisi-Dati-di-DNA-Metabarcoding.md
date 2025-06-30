@@ -209,11 +209,11 @@ In particolare:
 
 - **beta**: diversità inter-campione: utilizziamo delle misure che indicano quanto differenti sono due comunità. Queste misure non fanno altro che andare a compare i campioni a coppie, per cui alla fine dell'analisi si ottiene una matrice che indica la dissimilarità tra ciascuna coppia di campioni. Esistono diverse tipologie di metriche per calcolare la Beta diversità:   
   - Distanza di **Jaccard**: una misura qualitativa della dissimilarità;  
-              ![jaccard dissimilarity](Jaccard-Dissimilarity.gif)  
-              ![jaccard similarity](Jaccard_similarity.gif)  
+              [[https://github.com/bfosso/PMCUTSM/blob/main/Jaccard-Dissimilarity.gif|Jaccard-Dissimilarity.gif]]  
+              [[https://github.com/bfosso/PMCUTSM/blob/main/Jaccard-Dissimilarity.gif|Jaccard_similarity.gif]] 
               X e Y rappresentano i campioni in analisi e in particolare le specie osservate. Quindi la misura tiene conto solo del fatto che una specie sia osservata o meno e non della sua abbondanza.   
   - Distanza di **Bray-Curtis**: una misura quantitativa della dissimilarità;  
-              ![bray curtis](bray_curtis.gif)  
+              [[https://github.com/bfosso/PMCUTSM/blob/main/bray_curtis.gif|bray_curtis.gif]]
               Dove:  
                   - *i* e *j* sono i due campioni in analisi;  
                   - S<sub>i</sub> e S<sub>j</sub> rappresentano la somma delle conte delle specie osservate nei siti *i* e *j*;  
