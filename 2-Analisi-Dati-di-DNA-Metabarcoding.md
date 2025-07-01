@@ -250,7 +250,7 @@ In particolare:
     ```
     qiime diversity core-metrics-phylogenetic \
       --i-phylogeny rooted-tree_16S.qza \
-      --i-table table_16S.qza \
+      --i-table /data/practices_data/microbiome/table_16S.qza \
       --p-sampling-depth 50000 \
       --m-metadata-file metadata.csv \
       --p-n-jobs-or-threads 1 \
