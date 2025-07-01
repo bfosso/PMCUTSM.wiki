@@ -107,11 +107,6 @@
       <td> Lunch Break </td>
     </tr>
     <tr>
-      <td align="left"> 14:00 - 14:30 </td>
-      <td align="left"></td>
-      <td> Questions and answers </td>
-    </tr>
-    <tr>
       <td align="left"> 14:30 - 15:30 </td>
       <td align="left"> Lecture </td>
       <td align="left">
@@ -123,6 +118,11 @@
           <li>Differential Abundance Analysis</li>
         </ul>
         </td>
+    </tr>
+    <tr>
+      <td align="left"> 15:30 - 15:45 </td>
+      <td align="left"></td>
+      <td> Coffee Break </td>
     </tr>
     <tr>
       <td align="left"> 15:30 - 17:00 </td>
