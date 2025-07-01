@@ -76,6 +76,9 @@ Effettueremo tutte le analisi utilizzando il tool [**QIIME2**](https://qiime2.or
 Questo tool implementa sia un sistema che traccia l'origine dei dati e la loro elaborazione che uno per la loro visuallizzazione, 
 chiamato [**QIIME 2 View**](https://view.qiime2.org/).  
 
+Di seguito è mostrato una rappresentazione grafica del workflow che andremo ad applicare.
+![metabarcoding_wf.png](https://github.com/bfosso/PMCUTSM/blob/main/metabarcoding_wf.png)
+
 ## Preparazione dell'area di lavoro
 * Come prima operazione occorre accedere al server con le credenziali che vi sono state assegnate;
 * Successivamente va create la cartella `PD_microbiome` e bisogna posizionarsi al suo interno:  
