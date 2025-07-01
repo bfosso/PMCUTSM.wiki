@@ -148,6 +148,7 @@ Nella riga d' intestazione possiamo visualizzare alcune [informazioni tecniche](
 
 Il **Quality Score** o **Phred Score** è una misura della probabilità che la base letta sia erronea ed è calcolato utilizzando questa formula:  
 [[https://github.com/bfosso/PMCUTSM/blob/main/Q.png|Q.png]]
+
 Di fatto maggiore è il **Quality score** minore è la probabilità che la base chiamata sia erronea:  
 
 |  Q  |   P    | ASCII |
