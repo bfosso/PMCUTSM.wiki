@@ -239,7 +239,7 @@ In particolare:
   ```
   qiime diversity alpha-rarefaction \
       --i-table /data/practices_data/microbiome/table_16S.qza \
-      --i-phylogeny rooted-tree_16S.qza \
+      --i-phylogeny /data/practices_data/microbiome/rooted-tree_16S.qza \
       --p-max-depth 70000 \
       --p-min-depth 1000\
       --m-metadata-file metadata.csv \
@@ -249,7 +249,7 @@ In particolare:
 * Passiamo alla stima degli indici di diversità
     ```
     qiime diversity core-metrics-phylogenetic \
-      --i-phylogeny rooted-tree_16S.qza \
+      --i-phylogeny /data/practices_data/microbiome/rooted-tree_16S.qza \
       --i-table /data/practices_data/microbiome/table_16S.qza \
       --p-sampling-depth 50000 \
       --m-metadata-file metadata.csv \
