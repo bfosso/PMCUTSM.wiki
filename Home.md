@@ -59,7 +59,7 @@
       <td align="left">Amplicon sequencing: Variable regions vs full length</td>
     </tr>
      <tr>
-      <td align="left"> 17:30 - 18:00 </td>
+      <td align="left"> 10:00 - 10:30 </td>
       <td align="left">Hands-On</td>
       <td align="left"> <a href="https://github.com/bfosso/PMCUTSM/wiki/Indicazioni-per-accesso-alle-Macchine-Virtuali">Access to virtual machines and upload/download tests of files and folders</a></td>
     </tr>
