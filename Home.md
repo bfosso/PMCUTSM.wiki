@@ -1,6 +1,9 @@
 # Profiling of microbial communities using targeted and shotgun metagenomics
 
-## Programma del corso 
+
+
+## Course Program
+The lectures are available at the following [link](https://drive.google.com/drive/folders/1aogUy1HXgCKkjr_R4v0TDDg-BVK9ygUJ?usp=sharing).  
 
 ### **Day 1 - Welcome and general Introduction**
 <table>
@@ -35,9 +38,9 @@
       <td align="left"> Lecture </td>
       <td>
         <ul>
-          <li>What is metagenomics - metabarcoding vs shotgun</li>
-          <li>Intro on sequencing technologies - Second Generation Technologies - Third Generation Technologies</li>
-          <li>Introduction to DNA-metabarcoding - Historical notes- Applications: from the gut microbiome to food traceability</li>
+          <li>What is metagenomics - metabarcoding vs shotgun - <a href"https://www.uniba.it/it/docenti/monica-santamaria">Prof. Monica Santamaria</a></li>
+          <li>Intro on sequencing technologies - Second Generation Technologies - Third Generation Technologies - <a href="https://www.researchgate.net/profile/Elisabetta-Notario">Dott. Elisabetta Notario</a></li>
+          <li>Introduction to DNA-metabarcoding - Historical notes- Applications: from the gut microbiome to food traceability - Prof. Monica Santamaria</li>
         </ul>
       </td>
     </tr>
@@ -56,7 +59,7 @@
     <tr>
       <td align="left"> 09:00 - 09:45 </td>
       <td align="left"> Lecture </td>
-      <td align="left">Amplicon sequencing: Variable regions vs full length</td>
+      <td align="left">Amplicon sequencing: Variable regions vs full length - <a href="https://scholar.google.com/citations?user=TBeT9pIAAAAJ&hl=it">Prof. Bruno Fosso</a></td>
     </tr>
      <tr>
       <td align="left"> 10:00 - 10:30 </td>
@@ -67,6 +70,7 @@
       <td align="left"> 09:45 - 10:30 </td>
       <td align="left"> <a href="https://github.com/bfosso/PMCUTSM/wiki/2-Analisi-Dati-di-DNA-Metabarcoding">Hands-On</a> </td>
       <td align="left">
+      <a href="https://www.researchgate.net/profile/Giuseppe-Defazio">Dott. Giuseppe Defazio</a>
       <ul>
           <li>Characteristics of the raw sequencing data</li>
           <li>Data visualization</li>
@@ -85,6 +89,7 @@
       <td align="left"> 11:00 - 12:00 </td>
       <td align="left"> Lecture </td>
       <td>
+      Prof. Bruno Fosso
         <ul>
           <li>Denoising vs OTU-clustering & Chimera removal</li>
           <li>Taxonomic classification: Approaches based on similarity analysis vs Bayesian classifiers</li>
@@ -95,6 +100,7 @@
       <td align="left"> 12:00 - 13:00 </td>
       <td align="left"> <a href"https://github.com/bfosso/PMCUTSM/wiki/2-Analisi-Dati-di-DNA-Metabarcoding">Hands-On</a> </td>
       <td align="left">
+      Dott. Giuseppe Defazio
       <ul>
           <li>Data Denoising</li>
           <li>Taxonomic classification of data and visualization of relative abundances</li>
@@ -110,6 +116,7 @@
       <td align="left"> 14:30 - 15:30 </td>
       <td align="left"> Lecture </td>
       <td align="left">
+      Prof. Bruno Fosso & Dott. Giuseppe Defazio
       <ul>
           <li>Theoretical notes on the concept of Diversity and Diversity measures</li>
           <li>Data normalization for Rarefaction and CLR</li>
@@ -128,6 +135,7 @@
       <td align="left"> 15:30 - 17:00 </td>
       <td align="left"> <a href"https://github.com/bfosso/PMCUTSM/wiki/2-Analisi-Dati-di-DNA-Metabarcoding">Hands-On</a> </td>
       <td align="left">
+      Prof. Bruno Fosso & Dott. Giuseppe Defazio
       <ul>
           <li>Rarefaction and diversity metrics</li>
           <li>Statistical Comparison</li>
@@ -151,6 +159,7 @@
       <td align="left"> 09:00 - 10:30 </td>
       <td align="left"> Lecture </td>
       <td>
+      <a href="https://medphys.ba.infn.it/pierfrancesco-novielli/">Dott. Pierfrancesco Novielli</a> & <a href="https://medphys.ba.infn.it/pierfrancesco-novielli/">Dott. Pierpaolo Di Bitonto</a>
       <ul>
         <li>Fundamentals of Machine Learning and AI</li>
         <li>Introduction to Python for microbiome data analysis</li>
@@ -158,7 +167,7 @@
         <li>Microbiome data and their specificity- Compositional data and log-ratio transformations (clr, ilr, alr)</li>
         <li>Sparsity and over-dispersion problems</li>
         <li>Need for normalization and scalingDimensionality reduction</li>
-        <li>PCA, t-SNE, UMAP (advantages and limitations in microbiomic analysis)</li>
+        <li>PCA, t-SNE, UMAP (advantages and limitations in microbiomial analysis)</li>
         <li>Considerations on normalization, data balancing and cross-validation</li>
       </ul>
       </td>
@@ -172,6 +181,7 @@
       <td align="left"> 11:00 - 12:30 </td>
       <td align="left"> Hans-On </td>
       <td>
+      Dott. Pierfrancesco Novielli & Dott. Pierpaolo Di Bitonto
         <ul>
           <li>Data preprocessing and preparation for ML</li>
           <li>Data import and visualization</li>
@@ -189,6 +199,7 @@
       <td align="left"> 13:00 - 15:00 </td>
       <td align="left"> Lecture </td>
       <td align="left">
+      Dott. Pierfrancesco Novielli & Dott. Pierpaolo Di Bitonto
       <ul>
           <li>Machine Learning Models and Interpretability</li>
           <li>Machine Learning for the Microbiome</li>
@@ -211,12 +222,13 @@
     <tr>
       <td align="left"> 15:15 - 16:15 </td>
       <td align="left"> Lecture </td>
-      <td align="left"> <em><strong>The human microbiome and the Holobiont theory of evolution</em></strong> - Duccio Cavalieri - University of Florence</td>
+      <td align="left"> <em><strong>The human microbiome and the Holobiont theory of evolution</em></strong> - <a href="https://scholar.google.com/citations?user=jO7-A-oAAAAJ&hl=it">Duccio Cavalieri</a> - University of Florence</td>
     </tr>
     <tr>
       <td align="left"> 16:15 - 17:30 </td>
       <td align="left"> Hands-On </td>
       <td align="left">
+      Dott. Pierfrancesco Novielli & Dott. Pierpaolo Di Bitonto
       <ul>
           <li>Construction and interpretation of an ML model on metagenomic data- Training a classification model on abundance data</li>
           <li>Hyperparameter optimization with cross-validation</li>
@@ -321,7 +333,7 @@
 Time | Learning Experience | Topic
 -- | -- | -- 
 09:00-10:00 | Question Time | 
-10:00-11:00 | Lecture | _**The Food Microbiome**_ - Eugenio Parente, University of Basilicata
+10:00-11:00 | Lecture | _**The Food Microbiome**_ - <a href="https://scholar.google.com/citations?hl=it&user=5b3Zef0AAAAJ">Eugenio Parente</a>, University of Basilicata
 11:00-11:15 | Coffee Break
-11:15-12:15 | Lecture | _**Living with microbes: The microbiome of the built environment and its implications in human wellbeing**_ - Antonia Bruno, University of Milan Bicocca
-12:15-13:15 | Lecture | _**Strain-resolved metagenomics of the human and food microbiomes**_ - Edoardo Pasolli, University of Naples
+11:15-12:15 | Lecture | _**Living with microbes: The microbiome of the built environment and its implications in human wellbeing**_ - <a href="https://scholar.google.com/citations?hl=it&user=9KqLkjsAAAAJ">Antonia Bruno</a>, University of Milan Bicocca
+12:15-13:15 | Lecture | _**Strain-resolved metagenomics of the human and food microbiomes**_ - <a href="https://scholar.google.com/citations?user=2ZSn-B8AAAAJ&hl=en">Edoardo Pasolli</a>, University of Naples
