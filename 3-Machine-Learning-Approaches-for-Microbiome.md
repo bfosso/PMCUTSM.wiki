@@ -12,7 +12,7 @@ jupyter notebook /data/ML_pynb/prima_parte_ai.ipynb --allow-root --no-browser --
 
 Next, open up a new terminal and type:
 ```
-ssh -N -L 8888:localhost:8888 <YOUR_USER_NAME>@212.189.202.106
+ssh -i <YOUR_PRIVATE_KEY> -N -L 8888:localhost:8888 <YOUR_USER_NAME>@212.189.202.106
 ```
 
 Note it holds but doesn't do anything. It means that a tunnel is open
