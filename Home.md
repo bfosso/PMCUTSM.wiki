@@ -253,6 +253,7 @@ The lectures are available at the following [link](https://drive.google.com/driv
       <td align="left"> 09:00 - 10:30 </td>
       <td align="left"> Lecture </td>
       <td>
+      <a href="https://scholar.google.it/citations?user=2A5G8-YAAAAJ&hl=it&oi=ao">Dott. Claudio Donati</a> & <a href="https://scholar.google.com/citations?user=uvu1cngAAAAJ&hl=en">Dott. Paolo Manghi</a>
       <ul>
         <li>Brief introduction to the main analysis techniques:
         <ul>  
@@ -277,6 +278,7 @@ The lectures are available at the following [link](https://drive.google.com/driv
       <td align="left"> 11:00 - 12:30 </td>
       <td align="left"> Lecture </td>
       <td>
+      Dott. Claudio Donati & Dott. Paolo Manghi
         <ul>
           <li> Taxonomic and functional profiling using shotgun dataRaw data preprocessing: read filtering and host elimination</li>
           <li>Taxonomic profiling:- MetaPhlAn- Kraken2/Bracken</li>
@@ -295,7 +297,13 @@ The lectures are available at the following [link](https://drive.google.com/driv
     <tr>
       <td align="left"> 13:30 - 15:30 </td>
       <td align="left"> <a href="https://github.com/bfosso/PMCUTSM/wiki/4-%E2%80%90-Analysis-of-the-taxonomic-and-functional-composition-of-the-microbiome-through-shotgun-metagenomics">Hands-On</a> </td>
-      <td align="left">MetaPhlAn- Kraken2/Bracken- HUMANN</td>
+      <td align="left">
+      Dott. Paolo Manghi 
+      <ul>
+      <li>MetaPhlAn</li> 
+      <li>Kraken2/Bracken</li> 
+      <li>HUMANN</li> 
+      </td>
     </tr>
     <tr>
       <td align="left"> 15:00 - 15:30 </td>
@@ -305,12 +313,15 @@ The lectures are available at the following [link](https://drive.google.com/driv
     <tr>
       <td align="left"> 15:30 - 16:00 </td>
       <td align="left"> <a href="https://github.com/bfosso/PMCUTSM/wiki/4-%E2%80%90-Analysis-of-the-taxonomic-and-functional-composition-of-the-microbiome-through-shotgun-metagenomics">Hands-On</a> </td>
-      <td align="left">StrainPhlAn</td>
+      <td align="left">Dott. Paolo Manghi
+      <ul>StrainPhlAn</ul>
+      </td>
     </tr>
     <tr>
       <td align="left"> 16:00 - 17:00 </td>
       <td align="left"> Lecture </td>
       <td align="left">
+      Dott. Claudio Donati & Dott. Paolo Manghi
       <ul>
           <li>Metagenome assembly and binning</li>
           <li>Binning- Quality measures for MAGs</li>
