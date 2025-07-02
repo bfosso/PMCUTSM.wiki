@@ -12,11 +12,16 @@
 # Hands-on n.1 - Preprocessing of standard metagenomic data
 
 #### Step n.0: log in into your machine and explore the configuration
+1. browse https://docs.google.com/spreadsheets/d/17zbJIjaj1G7Gs2hAEzQq5cHbOj7RtzKpXKKlmNwrDSY/edit?gid=0#gid=0
+2. get your user
+3. get your SERVER-IP
+
+do
 ```
-ssh YOUR-NAME@212.189.202.106
+ssh USER-ID@SERVER-IP
 ```
 
-Check our yotu current location
+Check our your current location
 ```
 pwd
 ```
@@ -231,7 +236,7 @@ jupyter notebook /data/Jupyter/Alpha_diversity.ipynb --allow-root --no-browser -
 
 Next, open up a new terminal and type:
 ```
-ssh -N -L 8888:localhost:8888 <YOURNAME>@212.189.202.106
+ssh -N -L 8888:localhost:8888 <YOURNAME>@<YOUR-IP>
 ```
 
 Note it holds but doesn't do anything. It means that a tunnel is open
