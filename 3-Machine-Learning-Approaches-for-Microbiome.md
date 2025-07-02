@@ -7,7 +7,7 @@ conda activate r_notebook
 
 Next, open jupiter notebook:
 ```
-jupyter notebook /data/Jupyter/Alpha_diversity.ipynb --allow-root --no-browser --port=8888 --ip=127.0.0.1
+jupyter notebook /data/ML_pynb/prima_parte_ai.ipynb --allow-root --no-browser --port=8888 --ip=127.0.0.1
 ```
 
 Next, open up a new terminal and type:
