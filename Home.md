@@ -335,7 +335,7 @@ The lectures are available at the following [link](https://drive.google.com/driv
     <tr>
       <td align="left"> 20:30 </td>
       <td align="left"></td>
-      <td> <a href="https://github.com/bfosso/PMCUTSM/wiki/Social-Dinner">Social Beer</a> </td>
+      <td> <a href="https://github.com/bfosso/PMCUTSM/wiki/Social-Beer">Social Beer</a> </td>
     </tr>
   </tbody>
 </table>
